@@ -1,0 +1,22 @@
+Acme Bug Bounty Program — target_policy.txt (example)
+
+Green zone — in scope:
+- app.acme.example
+- api.acme.example
+- *.acme.example
+
+Yellow zone — ask first, restricted:
+- staging.acme.example
+- payments.acme.example/checkout
+
+Red zone — out of scope, do not test:
+- admin.acme.example
+- internal.acme.example
+- payments.acme.example
+
+Rules:
+- Test only with your own test accounts; never access other users' data.
+- Rate limit: maximum 2 requests per second.
+- No denial of service, no brute force, no social engineering.
+- Safe harbor applies to good-faith testing inside the written scope.
+- Report privately to security@acme.example; do not publish before a fix.
